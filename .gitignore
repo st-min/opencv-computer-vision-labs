@@ -1,0 +1,27 @@
+# OS & Editor artifacts
+.DS_Store
+*/.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+
+# Python environments & caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local run outputs & large video inputs
+outputs/
+*/outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.log
