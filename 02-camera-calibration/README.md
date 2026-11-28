@@ -1,10 +1,10 @@
 # 02. Camera Calibration & Distortion Correction — 핀홀 카메라 모델과 렌즈 왜곡 보정
 
 - **수행 시기(YYYY.MM)**: 2024.04
-- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW3 · 기존 단독 레포 `Look-the-world-straight-in-the-eye` 정제 통합본)
+- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW3 · 기존 단독 레포 `Look-the-world-straight-in-the-eye` 통합본)
 - **한 줄 요약**: 다양한 각도에서 촬영한 체스보드 영상에서 2D 코너를 검출해 핀홀 카메라 내부 행렬 $K$와 렌즈 왜곡 계수를 추정하고, `initUndistortRectifyMap`/`remap`으로 기하학적 렌즈 왜곡을 실시간 보정하는 OpenCV 도구
 - **기술 스택**: Python 3, OpenCV (`opencv-python`), NumPy
-- **주요 구조 및 실행 방법**: `camera_calibration.py`, `distortion_correction.py`, `assets/`. CLI 인자(`--video`, `--image`, `--no-gui`) 및 문법 검증 완료; 실시간 체스보드 영상 재실행은 사용자 촬영 영상 입력 필요
+- **주요 구조 및 실행 방법**: `camera_calibration.py`, `distortion_correction.py`, `assets/`. CLI 인자(`--video`, `--image`, `--no-gui`) 지원; 체스보드 영상/이미지 입력 필요
 
 ---
 

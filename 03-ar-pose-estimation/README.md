@@ -1,10 +1,10 @@
 # 03. 3D AR Pose Estimation — PnP 카메라 포즈 추정 및 3D→2D AR 오버레이
 
 - **수행 시기(YYYY.MM)**: 2024.04
-- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW4 · 기존 단독 레포 `What-s-the-chessboard-saying-` 정제 통합본)
+- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW4 · 기존 단독 레포 `What-s-the-chessboard-saying-` 통합본)
 - **한 줄 요약**: [02-camera-calibration](../02-camera-calibration/README.md)에서 구한 내부 파라미터 $K$와 `cv.solvePnP()`를 이용해 체스보드 대비 카메라의 6-DoF 3D 포즈$(\mathbf{R}, \mathbf{t})$를 추정하고, 체스보드 평면 위에 입체 3D `"Hi"` 와이어프레임을 실시간 AR 투영하는 OpenCV 구현
 - **기술 스택**: Python 3, OpenCV (`opencv-python`), NumPy
-- **주요 구조 및 실행 방법**: `pose_estimation_chessboard.py`, `assets/`. CLI 인자(`--video`, `--image`, `--no-gui`) 및 문법 검증 완료; 실시간 체스보드 영상 재실행은 사용자 촬영 영상 입력 필요
+- **주요 구조 및 실행 방법**: `pose_estimation_chessboard.py`, `assets/`. CLI 인자(`--video`, `--image`, `--no-gui`) 지원; 체스보드 영상/이미지 입력 필요
 
 ---
 

@@ -1,10 +1,10 @@
 # 01. Photo-to-Cartoon — 양방향 필터 & 적응형 엣지 마스킹
 
 - **수행 시기(YYYY.MM)**: 2024.03
-- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW2 · 기존 단독 레포 `Photo-to-Cartoon` 정제 통합본)
+- **출처/맥락**: 서울과학기술대학교 3학년 1학기 `컴퓨터비전` 실습 과제 (HW2 · 기존 단독 레포 `Photo-to-Cartoon` 통합본)
 - **한 줄 요약**: 양방향 필터(Bilateral Filter)의 에지 보존 색상 평활화와 국소 적응형 임계값(Adaptive Threshold) 윤곽선 마스크를 결합해 일반 사진과 필름 사진을 만화풍 스타일로 변환하는 OpenCV 파이프라인
 - **기술 스택**: Python 3, OpenCV (`opencv-python`), NumPy
-- **주요 구조 및 실행 방법**: `photo_to_cartoon.py`, `samples/sample_photo.jpg`, `assets/`. `python3 photo_to_cartoon.py --input samples/sample_photo.jpg --output outputs/cartoon.jpg --no-gui` **로컬 실행 검증 완료**
+- **주요 구조 및 실행 방법**: `photo_to_cartoon.py`, `samples/sample_photo.jpg`, `assets/`. `python3 photo_to_cartoon.py --input samples/sample_photo.jpg --output outputs/cartoon.jpg --no-gui`로 즉시 실행 가능
 
 ---
 
@@ -37,7 +37,7 @@
 
 ## 실행 결과 (`./assets/`)
 
-### 1. 동봉 COCO 공개 샘플 실측 결과 (`--no-gui` 로컬 실행 검증)
+### 1. 동봉 COCO 공개 샘플 변환 결과
 
 | 원본 입력 (`./assets/sample_input.jpg`) | 카툰 변환 결과 (`./assets/sample_cartoon.jpg`) |
 | :---: | :---: |
@@ -60,7 +60,7 @@
 # 1. 저장소 루트에서 의존성 설치
 pip install -r ../requirements.txt
 
-# 2. 헤드리스 즉시 실행 (동봉 COCO 샘플 — 로컬 실행 검증 완료)
+# 2. 헤드리스 즉시 실행 (동봉 COCO 샘플)
 python3 photo_to_cartoon.py \
   --input samples/sample_photo.jpg \
   --output outputs/cartoon_output.jpg \
